@@ -4,3 +4,6 @@
 - [x] Redesign the enquiry journey with connected stages and an interactive illustrative preview.
 - [x] Review all pages and refine highlight, card, and typography consistency.
 - [x] Explain Vercel enquiry requirements without changing the current hosting setup.
+- [x] Create a dedicated Google spreadsheet, “Grewella Form Submissions,” with Enquiries and Appointments tabs and matching headings.
+- [ ] Connect website form submissions to the new spreadsheet (blocked: the project spreadsheet setting was not updated).
+- [ ] Send owner alerts to agtech918@gmail.com and customer acknowledgements (blocked: a verified sender domain is not configured).
