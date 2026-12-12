@@ -7,3 +7,5 @@
 - [x] Create a dedicated Google spreadsheet, “Grewella Form Submissions,” with Enquiries and Appointments tabs and matching headings.
 - [ ] Connect website form submissions to the new spreadsheet (blocked: the project spreadsheet setting was not updated).
 - [ ] Send owner alerts to agtech918@gmail.com and customer acknowledgements (blocked: a verified sender domain is not configured).
+- [ ] Add route-specific search metadata, structured data, and crawler discovery files for search and AI crawlers.
+- [ ] Verify the consent overlay leaves homepage content available to non-JavaScript crawlers and check semantic headings.
