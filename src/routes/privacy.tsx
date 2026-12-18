@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => seo("Privacy Notice | Grewella", "How Grewella collects, uses and handles the information you share through this website."),
+  head: () => seo("Privacy Policy | Grewella", "Learn what information Grewella collects through website forms, why it is used, how it is stored and how to manage consent.", "/privacy"),
   component: () => (
     <>
       <PageHero eyebrow="Privacy" title="Privacy notice" intro="Plain-language summary of how we handle your information. Last updated October 2026." />

@@ -3,7 +3,7 @@ import { FinalCTA, PageHero, Pricing } from "@/components/site/Sections";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/pricing")({
-  head: () => seo("Pricing | Grewella", "Custom website projects, Basic Website Care at ₹499/month, and Growth & Automation at ₹999/month."),
+  head: () => seo("Website Design & Care Pricing | Grewella", "Compare custom website development, Basic Website Care at ₹499 per month, and Growth & Automation at ₹999 per month.", "/pricing"),
   component: () => (
     <>
       <PageHero eyebrow="Pricing" title="Transparent pricing, clearly scoped." intro="No hidden fees, no fake discounts. One-time and monthly charges are always shown separately." />

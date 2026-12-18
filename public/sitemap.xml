@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://grewella.vercel.app/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://grewella.vercel.app/services</loc></url>
+  <url><loc>https://grewella.vercel.app/work</loc></url>
+  <url><loc>https://grewella.vercel.app/process</loc></url>
+  <url><loc>https://grewella.vercel.app/pricing</loc></url>
+  <url><loc>https://grewella.vercel.app/faq</loc></url>
+  <url><loc>https://grewella.vercel.app/contact</loc></url>
+  <url><loc>https://grewella.vercel.app/book</loc></url>
+  <url><loc>https://grewella.vercel.app/privacy</loc></url>
+  <url><loc>https://grewella.vercel.app/terms</loc></url>
+</urlset>

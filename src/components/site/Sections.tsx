@@ -100,7 +100,7 @@ export function Services({ full = false }: { full?: boolean }) {
         <Reveal className="mt-14 grid overflow-hidden rounded-[2rem] bg-ink text-on-dark lg:grid-cols-2">
           <div className="p-8 sm:p-12">
             <p className="eyebrow text-coral">01 — Website design & development</p>
-            <h3 className="mt-4 text-3xl font-bold">Professional, mobile-first websites built around your business.</h3>
+            <h2 className="mt-4 text-3xl font-bold">Professional, mobile-first websites built around your business.</h2>
             <ul className="mt-6 grid gap-3 text-on-dark-muted sm:grid-cols-2">
               {["Landing pages & multi-page sites", "Layouts that work on every phone", "Service / product information", "Contact & WhatsApp buttons", "Agreed enquiry forms", "Basic on-page SEO", "Help with going live"].map((d) => (
                 <li key={d} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-lime" />{d}</li>
@@ -117,7 +117,7 @@ export function Services({ full = false }: { full?: boolean }) {
           {/* 02 — lead capture */}
           <Reveal className="card-lift rounded-[2rem] bg-coral p-8 text-ink lg:col-span-2 sm:p-10">
             <p className="eyebrow">02 — Lead capture</p>
-            <h3 className="mt-4 text-2xl font-bold sm:text-3xl">Make it easier for customers to reach you — and keep enquiries organised.</h3>
+            <h2 className="mt-4 text-2xl font-bold sm:text-3xl">Make it easier for customers to reach you — and keep enquiries organised.</h2>
             <div className="mt-6 flex flex-wrap gap-2">
               {([["Enquiry forms", "now"], ["Click-to-call & WhatsApp", "now"], ["Google Sheets lead records", "setup"], ["Email notifications", "setup"], ["Basic lead organisation", "setup"]] as [string, Avail][]).map(([d, a]) => (
                 <span key={d} className="flex w-full flex-wrap items-center justify-between gap-2 border-b border-ink/20 py-3 text-sm">{d}<Tag a={a} /></span>
@@ -128,7 +128,7 @@ export function Services({ full = false }: { full?: boolean }) {
           <Reveal delay={100} className="card-lift rounded-[2rem] border border-border bg-paper p-8 sm:p-10">
             <Bot className="size-10 text-violet" />
             <p className="eyebrow mt-5 text-violet">03 — Business automation</p>
-            <h3 className="mt-3 text-2xl font-bold text-ink">Less repetitive work.</h3>
+            <h2 className="mt-3 text-2xl font-bold text-ink">Less repetitive work.</h2>
             <p className="mt-3 text-muted-foreground">Enquiry alerts, approved follow-ups, review requests, basic reports and selected integrations.</p>
             <div className="mt-5 flex flex-wrap gap-2"><Tag a="setup" /><Tag a="paid" /></div>
           </Reveal>
@@ -139,7 +139,7 @@ export function Services({ full = false }: { full?: boolean }) {
           <Wrench className="size-12 shrink-0 text-violet" />
           <div className="flex-1">
             <p className="eyebrow text-violet">04 — Website care</p>
-            <h3 className="mt-2 text-2xl font-bold text-ink">Keep your website maintained, with clearly defined support.</h3>
+            <h2 className="mt-2 text-2xl font-bold text-ink">Keep your website maintained, with clearly defined support.</h2>
             <p className="mt-2 text-muted-foreground">Agreed minor content updates, basic technical checks, issue reporting and hosting/domain coordination. Support is defined per plan — never "unlimited".</p>
           </div>
           <Link to="/pricing" className="btn btn-dark">See care plans</Link>

@@ -4,7 +4,7 @@ import { PageHero } from "@/components/site/Sections";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/book")({
-  head: () => seo("Book a Consultation | Grewella", "Request a free phone, video or in-person consultation with Grewella to discuss your website."),
+  head: () => seo("Book a Website Consultation | Grewella", "Request a phone, video or in-person consultation with Grewella to discuss your business website and project needs.", "/book"),
   component: () => (
     <>
       <PageHero eyebrow="Book a consultation" title="Let's talk about your project." intro="Pick a preferred date and time. We'll confirm the exact slot with you — your consultation is booked only once we confirm." />

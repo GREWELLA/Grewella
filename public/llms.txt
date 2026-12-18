@@ -1,0 +1,35 @@
+# Grewella
+
+> A small-business web studio in India building websites and practical digital systems.
+
+Grewella helps small businesses improve their online presence, make it easier for customers to enquire, and keep their websites cared for. Website projects are scoped and quoted after a conversation.
+
+## Core services
+
+- Website Design & Development: Custom, mobile-first business websites.
+- Lead Capture Systems: Website enquiry forms and organised lead workflows.
+- Business Automation: Practical integrations and selected business notifications, subject to setup and any third-party costs.
+- Website Care: Ongoing maintenance and agreed support; Basic Website Care starts at ₹499 per month.
+
+## Featured work
+
+- [Aurelia Clinic](/work): Healthcare website concept, created by Grewella and not client work.
+- [Local Craft](/work): Retail website concept, created by Grewella and not client work.
+- [Meridian Advisory](/work): Professional services website concept, created by Grewella and not client work.
+
+## Public pages
+
+- [Home](/): Grewella's services and small-business web studio overview.
+- [Services](/services): Website development, lead capture, automation and care.
+- [Our Work](/work): Illustrative website concepts.
+- [Process](/process): Discover, design, build and launch.
+- [Pricing](/pricing): Website project and monthly care pricing.
+- [FAQ](/faq): Answers about projects, pricing, ownership and support.
+- [Contact](/contact): Start a project enquiry.
+- [Book a Consultation](/book): Request a phone, video or in-person consultation.
+- [Privacy Policy](/privacy): Website data handling and consent information.
+- [Terms & Conditions](/terms): Website and project terms.
+
+## Optional
+
+- [Grewella homepage](https://grewella.vercel.app/): Canonical public site.

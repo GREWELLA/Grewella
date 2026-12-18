@@ -15,7 +15,23 @@ const QA = [
 ];
 
 export const Route = createFileRoute("/faq")({
-  head: () => seo("FAQ | Grewella", "Answers to common questions about Grewella websites, pricing, ownership, timelines and support."),
+  head: () => ({
+    ...seo("Grewella FAQ | Websites, Pricing & Support", "Answers about website costs, timelines, ownership, mobile design, enquiries, automation setup and care plans.", "/faq"),
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: QA.map(([question, answer]) => ({
+            "@type": "Question",
+            name: question,
+            acceptedAnswer: { "@type": "Answer", text: answer },
+          })),
+        }),
+      },
+    ],
+  }),
   component: () => (
     <>
       <PageHero eyebrow="FAQ" title="Questions, answered simply." />

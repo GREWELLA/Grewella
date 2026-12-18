@@ -14,3 +14,4 @@
 - Hero 3D is layered CSS 3D transforms (no WebGL). Why: keeps mobile performance high.
 - Business constants (phone, form options) live in `src/lib/site.ts`. Why: one place to replace placeholders.
 - The enquiry journey uses a shared client-side illustrative preview, separate from form submission logic. Why: interactive service demonstrations must not send or imply real enquiries.
+- Public SEO metadata is authored per route through the shared SEO helper, with static crawler files and an explicit prerender inventory. Why: every public page stays independently discoverable by search and AI crawlers.

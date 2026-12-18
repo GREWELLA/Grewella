@@ -11,5 +11,18 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    pages: [
+      { path: "/" },
+      { path: "/services" },
+      { path: "/work" },
+      { path: "/process" },
+      { path: "/pricing" },
+      { path: "/faq" },
+      { path: "/contact" },
+      { path: "/book" },
+      { path: "/privacy" },
+      { path: "/terms" },
+    ],
+    prerender: { enabled: true, autoStaticPathsDiscovery: false },
   },
 });

@@ -55,10 +55,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#101117" },
-      { title: "Grewella | Creative Websites for Growing Businesses" },
-      { name: "description", content: "Grewella creates thoughtful, mobile-first websites and practical digital solutions for small businesses." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
+      { property: "og:site_name", content: "Grewella" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

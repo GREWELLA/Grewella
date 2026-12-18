@@ -6,7 +6,7 @@ import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/contact")({
   validateSearch: z.object({ service: z.string().optional() }),
-  head: () => seo("Start a Project | Grewella", "Tell Grewella about your business and the website you need. We'll reply to discuss scope and next steps."),
+  head: () => seo("Start a Website Project | Grewella", "Share your business, website goals and preferred contact method with Grewella. We will review your enquiry and discuss next steps.", "/contact"),
   component: Contact,
 });
 

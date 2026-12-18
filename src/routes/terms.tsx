@@ -3,7 +3,7 @@ import { PageHero } from "@/components/site/Sections";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/terms")({
-  head: () => seo("Terms of Service | Grewella", "The basic terms for using the Grewella website and working with Grewella."),
+  head: () => seo("Terms & Conditions | Grewella", "Read the terms for using the Grewella website, receiving project quotes, care plans, payments and website handover.", "/terms"),
   component: () => (
     <>
       <PageHero eyebrow="Legal" title="Terms of service" />
